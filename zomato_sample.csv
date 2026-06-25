@@ -1,0 +1,11 @@
+location,online_order,book_table,votes,cuisines,Cost2plates,rate
+JP Nagar,Yes,No,150,North Indian,300,4.1/5
+Koramangala,No,Yes,230,South Indian,450,3.8/5
+Indiranagar,Yes,No,520,Fast Food,600,4.5/5
+Whitefield,Yes,Yes,120,Chinese,700,NEW
+HSR Layout,No,No,90,Cafe,250,3.2/5
+Koramangala,Yes,No,340,North Indian,500,4.0/5
+Indiranagar,No,Yes,280,Italian,650,4.3/5
+JP Nagar,Yes,No,80,South Indian,350,-
+MG Road,No,Yes,410,Continental,800,4.7/5
+Electronic City,Yes,No,60,Desserts,280,3.9/5
